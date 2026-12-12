@@ -6,7 +6,7 @@ using System.Collections;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance = null;
-    private int sceneCount;
+    private int sceneCount; 
 
     
     void Awake()
@@ -27,11 +27,13 @@ public class GameManager : MonoBehaviour
 
     void Init()
     {
-        //SceneManager.LoadScene(1); //loading scene 1 by index
-        CurtainManager.FindCurtains();
+        SceneManager.LoadScene(1); //loading scene 1 by index
     }
 
-    
+    void Start()
+    {
+        CurtainManager.FindCurtains();
+    }
 
     public void OnNextClick()
     {

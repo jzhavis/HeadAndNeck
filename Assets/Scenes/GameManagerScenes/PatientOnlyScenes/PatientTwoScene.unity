@@ -558,9 +558,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Hyperdensity of left middle cerebral artery\n\nLarge area of hypodensity
-    involving the left lateral frontal, parietal, and temporal lobes. Altered white-grey
-    matter differentiation. \n\nWidespread edema and midline shift towards the right. "
+  m_text: 'Small area of restricted diffusion within the left internal capsule.
+
+
+    Suggestive
+    of left lacunar infarct; correlate clinically.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d19baf3a883c28946ad4e100aef11a4c, type: 2}
   m_sharedMaterial: {fileID: 6646896047388654100, guid: d19baf3a883c28946ad4e100aef11a4c, type: 2}
