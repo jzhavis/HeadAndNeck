@@ -24,7 +24,10 @@ public class ManageImagingUI : MonoBehaviour
 
     void Update()
     {
-        imageFrame.GetComponent<Image>().sprite = patientImages[currentImageIndex];
+        if (ScoreTracker.patientIndex != 3) //patient 3 has no scroll CT
+        {
+            imageFrame.GetComponent<Image>().sprite = patientImages[currentImageIndex];
+        }
     }
 
     public void CTButton()
@@ -58,7 +61,7 @@ public class ManageImagingUI : MonoBehaviour
             leaveBlank = GameObject.FindGameObjectWithTag("MainCamera");
         }
         ManagePatientRoomScene managePatientRoomScene = leaveBlank.GetComponent<ManagePatientRoomScene>();
-        managePatientRoomScene.BackToPhysicalExam();
+        managePatientRoomScene.ShowPatientExam();
     }
 
 }
