@@ -78,7 +78,15 @@ public class ManageFeedbackScene : MonoBehaviour
             }
             yield return new WaitForSeconds(delay);
         }
+        FadeInBts();
+    }
+
+    public void FadeInBts()
+    {
         panelRestartExit.SetActive(true);
+        Animator panelAnim = panelRestartExit.GetComponent<Animator>();
+        panelAnim.Play("FadeBtAnim", -1, 0f);
+
     }
 
 }
