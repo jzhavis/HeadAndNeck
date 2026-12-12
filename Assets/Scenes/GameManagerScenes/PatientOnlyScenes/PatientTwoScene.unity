@@ -1841,6 +1841,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4837539293336739504, guid: 43e1f2828ed6ddf4b81568fe96e8c850, type: 3}
   m_PrefabInstance: {fileID: 1635596381}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1635596383 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4409010090196791978, guid: 43e1f2828ed6ddf4b81568fe96e8c850, type: 3}
+  m_PrefabInstance: {fileID: 1635596381}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1836436951
 GameObject:
   m_ObjectHideFlags: 0
@@ -2712,6 +2717,7 @@ GameObject:
   - component: {fileID: 3095979153572225804}
   - component: {fileID: 624723045007549119}
   - component: {fileID: 6906743330632212527}
+  - component: {fileID: 6906743330632212528}
   m_Layer: 6
   m_Name: PatientTwoUI
   m_TagString: Untagged
@@ -3662,6 +3668,24 @@ MonoBehaviour:
   radNote: {fileID: 0}
   imagingBtText: {fileID: 0}
   radNoteBtText: {fileID: 0}
+--- !u!114 &6906743330632212528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2054015854266554703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dd1cc31e9dbdab4cb5d7507e7f8f0bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatientRoomLinkScenes
+  roomCamera: {fileID: 0}
+  patientObjects:
+  - {fileID: 756388785506068561}
+  - {fileID: 3952756789494548582}
+  - {fileID: 213764222}
+  - {fileID: 1635596383}
 --- !u!222 &7059911238795134949
 CanvasRenderer:
   m_ObjectHideFlags: 0

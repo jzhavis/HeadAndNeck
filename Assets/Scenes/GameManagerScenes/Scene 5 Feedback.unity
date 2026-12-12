@@ -1797,7 +1797,7 @@ MonoBehaviour:
   answerIcon:
   - {fileID: -42311569, guid: f34ef4c573e522d41b34f6609e55e530, type: 3}
   - {fileID: 89369342, guid: f34ef4c573e522d41b34f6609e55e530, type: 3}
-  panelRestartExit: {fileID: 0}
+  panelRestartExit: {fileID: 1908267657}
 --- !u!1 &1266708723
 GameObject:
   m_ObjectHideFlags: 0
@@ -2674,6 +2674,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34d19e5d0bdfcd545b1285c6015b6be8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PLEASE
+  nextBt: {fileID: 0}
+  feedbackBt: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

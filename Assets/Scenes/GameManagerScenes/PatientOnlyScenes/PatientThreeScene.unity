@@ -447,7 +447,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &532358638
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5675,6 +5675,7 @@ GameObject:
   - component: {fileID: 3713725922030356607}
   - component: {fileID: 4122476806036092167}
   - component: {fileID: 1975299300553553076}
+  - component: {fileID: 5484104532237432357}
   - component: {fileID: 5484104532237432356}
   m_Layer: 6
   m_Name: PatientThreeUI
@@ -5936,7 +5937,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1897720072505537274
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6112,7 +6113,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2850651026565387688
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6856,7 +6857,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1099879939721301828}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc77094b63362054ebd64f2219f68e26, type: 3}
   m_Name: 
@@ -6867,6 +6868,24 @@ MonoBehaviour:
   radNote: {fileID: 0}
   imagingBtText: {fileID: 0}
   radNoteBtText: {fileID: 0}
+--- !u!114 &5484104532237432357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099879939721301828}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dd1cc31e9dbdab4cb5d7507e7f8f0bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatientRoomLinkScenes
+  roomCamera: {fileID: 0}
+  patientObjects:
+  - {fileID: 1854886994842435162}
+  - {fileID: 2673406622384561773}
+  - {fileID: 532358637}
+  - {fileID: 652716678}
 --- !u!95 &5488982863702081800
 Animator:
   serializedVersion: 7
