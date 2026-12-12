@@ -32,6 +32,7 @@ public class ManagePatientRoomScene : MonoBehaviour
     void OnDisable()
     {
         SceneManager.sceneLoaded -= OnSceneLoaded;
+        CurtainManager.CloseCurtains();
     }
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
@@ -113,7 +114,7 @@ public class ManagePatientRoomScene : MonoBehaviour
 
     public IEnumerator CameraIntoRoom()
     {
-        CurtainManager.OpenCurtains();
+        //CurtainManager.OpenCurtains();
         yield return null;
     }
 
