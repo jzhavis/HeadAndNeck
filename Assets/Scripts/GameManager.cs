@@ -11,28 +11,21 @@ public class GameManager : MonoBehaviour
     
     void Awake()
     {
-        if (instance == null)
-        {
-            instance = this;
-        }
-        else
+        if (instance != null && instance != this)
         {
             Destroy(gameObject);
-            Init();
+            return;
         }
-
+        
+        instance = this;
         DontDestroyOnLoad(this);
         sceneCount = SceneManager.sceneCountInBuildSettings;
+        Init();
     }
 
     void Init()
     {
-        SceneManager.LoadScene(1); //loading scene 1 by index
-    }
-
-    void Start()
-    {
-        CurtainManager.FindCurtains();
+        SceneManager.LoadScene(1, LoadSceneMode.Single); //loading scene 1 by index
     }
 
     public void OnNextClick()

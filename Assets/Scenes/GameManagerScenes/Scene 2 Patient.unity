@@ -1375,6 +1375,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ManagePatientRoomScene
   mainUIPanel: {fileID: 864808634244990041}
   panel: {fileID: 0}
+  dialoguePanel: {fileID: 0}
+  physicalExamPanel: {fileID: 0}
+  imagingPanel: {fileID: 0}
+  patientAnimator: {fileID: 0}
+  patient: {fileID: 0}
 --- !u!114 &8136478330109598569
 MonoBehaviour:
   m_ObjectHideFlags: 0
