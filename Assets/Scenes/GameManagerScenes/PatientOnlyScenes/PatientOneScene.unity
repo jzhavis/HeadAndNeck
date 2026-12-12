@@ -6290,7 +6290,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '"INSERT COMPLAINT HERE"'
+  m_text: Allo Doctor, my wife is concerned because I dropped my cup... Sure, I'm
+    aving some diffeculty speaking and moving my arm, but I've also been tired...
+    Surely this will go away with rest?
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d19baf3a883c28946ad4e100aef11a4c, type: 2}
   m_sharedMaterial: {fileID: 6646896047388654100, guid: d19baf3a883c28946ad4e100aef11a4c, type: 2}
@@ -6317,7 +6319,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
+  m_fontSize: 27.85
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -6356,7 +6358,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 0, w: -35.09839}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -6386,7 +6388,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 127, y: -19}
+  m_AnchoredPosition: {x: 122.72, y: -11}
   m_SizeDelta: {x: 676.8619, y: 118.1563}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1680723527
@@ -7123,26 +7125,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'I HAVE COMPLAINTS AND I WISH TO VOICE THEM TO A MEDICAL PROFESSIONAL PLEEASE
-
-
-    SL;DKJF;ALKSDHF;LSKDAJF;LKASDJFL;SAKDJFS;DAKFJA
-
-    FASJDLKFJA;SLDKFJL;SAKFJ
-
-    ASJD;LFKJA;SLDKFJ;ASKLDF
-
-    ADSF;LASDKFJ;LSKADJF
-
-    ASDL;KFJA;SLKDJFL;SKA
-
-    ASDLFKJAS;LDKFJA;SLKDJF
-
-    ASDFLKASJDFLKSJADL;AS;;
-
-    ;ALSKDJF;LSADKF
-
-'
+  m_text: "At 9:20PM: Mr. Banny Duksh is a 72yo gentleman who presented to A&E with
+    his wife. \nHis wife reports that at 08:15PM, whilst eating dinner, he suddenly
+    dropped his cup, developed difficulty speaking and could no longer move his right
+    arm properly.\nHe was completely well at 08.00PM."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d19baf3a883c28946ad4e100aef11a4c, type: 2}
   m_sharedMaterial: {fileID: 6646896047388654100, guid: d19baf3a883c28946ad4e100aef11a4c, type: 2}
@@ -7169,7 +7155,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 19.75
+  m_fontSize: 28
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -8196,6 +8182,7 @@ GameObject:
   - component: {fileID: 8107925457779821305}
   - component: {fileID: 4591175495623968066}
   - component: {fileID: 8107925457779821306}
+  - component: {fileID: 8107925457779821307}
   m_Layer: 5
   m_Name: ImagingPanel
   m_TagString: ImagingUI
@@ -10005,6 +9992,9 @@ MonoBehaviour:
   uIDelay: 0
   rightFNBt: {fileID: 0}
   leftFNBt: {fileID: 0}
+  smileBt: {fileID: 0}
+  browBt: {fileID: 0}
+  cheekBt: {fileID: 0}
 --- !u!114 &5343616997882257609
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11209,6 +11199,29 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 0
   m_IgnoreParentGroups: 0
+--- !u!223 &8107925457779821307
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1173515420637022210}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 2
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
 --- !u!1 &8197024388447862288
 GameObject:
   m_ObjectHideFlags: 0
@@ -11262,6 +11275,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1dd1cc31e9dbdab4cb5d7507e7f8f0bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PatientRoomLinkScenes
+  roomCamera: {fileID: 0}
   patientObjects:
   - {fileID: 1001505230}
   - {fileID: 5531753346401109231}

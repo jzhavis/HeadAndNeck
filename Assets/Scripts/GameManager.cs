@@ -6,32 +6,27 @@ using System.Collections;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance = null;
-    private int sceneCount;
+    private int sceneCount; 
 
     
     void Awake()
     {
-        if (instance == null)
-        {
-            instance = this;
-        }
-        else
+        if (instance != null && instance != this)
         {
             Destroy(gameObject);
-            Init();
+            return;
         }
-
+        
+        instance = this;
         DontDestroyOnLoad(this);
         sceneCount = SceneManager.sceneCountInBuildSettings;
+        Init();
     }
 
     void Init()
     {
-        //SceneManager.LoadScene(1); //loading scene 1 by index
-        CurtainManager.FindCurtains();
+        SceneManager.LoadScene(1, LoadSceneMode.Single); //loading scene 1 by index
     }
-
-    
 
     public void OnNextClick()
     {

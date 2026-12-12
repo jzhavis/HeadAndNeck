@@ -1218,6 +1218,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f60f16d8e56c7ab4fa0caa5199a7e84b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnimationEvents
+  cameraOnPatient: 0
+  cameraOnMonitor: 0
   slidingDoorsOpen: 1
   strokeAlerted: 1
   patientAtDoor: 1
